@@ -89,3 +89,8 @@ ORDER BY c.CustomerId;
 SELECT TrackId,Name, Milliseconds FROM Track WHERE Milliseconds > (
 SELECT AVG(Milliseconds) FROM Track)ORDER BY Milliseconds DESC LIMIT 20;
 
+
+
+
+
+
